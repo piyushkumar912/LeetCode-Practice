@@ -18,9 +18,9 @@ class Solution {
         if(root == null){
             return true;
         }
-        int leftHeight = height(root.left);
-        int rightHeight = height(root.right);
-        if(Math.abs(leftHeight - rightHeight) > 1){
+        int lH= height(root.left);
+        int rH = height(root.right);
+        if(Math.abs(lH - rH) > 1){
             return false;
         }
          return isBalanced(root.left) &&
